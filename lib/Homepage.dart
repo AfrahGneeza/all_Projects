@@ -113,7 +113,7 @@ class _HomepageState extends State<Homepage> {
           height: 25,
           width: 25,
           decoration: BoxDecoration(
-            border: Border.all(color: Colors.grey),
+            border: Border.all(color: Colors.purple),
           ),
           child: Icon(Icons.check,size: 20,),
         ) ,
